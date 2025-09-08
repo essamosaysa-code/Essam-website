@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Contains All the Necessary Meta-tags in head section -->
+	<meta charset="utf-8"/>
+	<meta name="description" content="Demonstrates some basic HTML content elements and CSS" />
+    <meta name="keywords" content="HTML5, tags, CSS" />
+    <meta name="author" content="Essam Osaysa"  />
+	
+<!-- Page title in head section -->
+	<title> System Analyst Jobs </title>
+	
+	<!-- Javascript -->
+<script type="text/javascript" src="scripts/apply.js"></script> 	
+	
+<!-- CSS link in head section -->	
+	<link href="styles/style.css" rel="stylesheet"/>
+</head>
+	
+<body id="applyForm">
+<header>
+<!-- Here I have used Logo of My company -->	
+	<img src="images/sys_arhitect.png" alt="System Architect Logo" />
+	<h1> Essam's Company</h1>
+	<h2> IT Department </h2>
+	
+<!-- Here I have used Navigations -->	
+	<nav>
+	<a href="index.html">Index</a>
+	<a href="jobs.html">Jobs</a>
+	<a href="apply.html">Apply</a>
+	<a href="about.html">About</a>
+	<a href="enhancements.html">Enhancements</a>
+	</nav>
+</header>
+
+<h2><strong>Please fill the form to apply for the job</strong> <div id="countdown"></div></h2>
+<form method="post" action="https://mercury.swin.edu.au/it000000/formtest.php"  novalidate="novalidate">
+
+<fieldset>
+<legend>Job Reference</legend>
+<label for="jobref">Job Reference Number: <span  id="jobref"></span></label> 
+        
+    
+</fieldset>
+
+<fieldset>
+<legend>personal information</legend>
+
+<p><label for="first_name">First name</label>
+<input type="text" name="first name" id="first_name" pattern="[a-za-z]+" maxlength="20" size="22" required="required"/><span id="firstNameVal"></span>
+
+<p>
+<label for="last_name">Last name</label>
+<input type="text" name="last name" id="last_name" pattern="[a-za-z]+" maxlength="20" size="22" required="required"/><span id="lastNameVal"></span>
+</p>
+
+<p>
+            <label for="dob">Date of Birth</label> 
+			<input type="text"  name= "dob" id="dob" placeholder="dd/mm/yyyy"  pattern="\d{2}\/\d{2}\/\d{4}" maxlength="10" size="13" required="required"/><span id="ageVal"></span>
+</p>
+</fieldset>
+
+<fieldset>
+  <legend>Gender</legend>      
+                <p>
+                    <input type="radio" name="gender" id="male" value="m" required="required" />
+                    <label for="male">male</label>
+                </p>
+                <p>
+                    <input type="radio" name="gender" id="female" value="f" />
+                    <label for="female">female</label>
+                </p>
+				
+            </fieldset>
+<fieldset>
+<legend>Address information</legend>
+<p><label for="street">Street address</label>
+<input type="text" name="street address" id="street" maxlength="40" required="required"/>
+</p>
+<p>
+<label for="suburb">Sububr/town</label>
+<input type="text" name="sububr/town" id="suburb" maxlength="40" required="required"/>
+</p>
+
+<p><label for="state">State</label> 
+				<select name="state"  id="state" required="required" >
+					<option value="" >please select</option>
+					<option value="VIC"> VIC</option>			
+					<option value="NSW">NSW</option>
+					<option value="QLD">QLD</option>
+					<option value="NT">NT</option>
+					<option value="WA">WA</option>
+					<option value="SA">SA</option>
+					<option value="TAS">TAS</option>
+					<option value="ACT">ACT</option>
+				</select>
+		
+</p>
+<p id="postcodeVal"></p>	
+<p>	
+<label for="street">Postcode</label>
+<input type="text" name= "postcode" id="postCode" maxlength="4" size="7" pattern="\d{4}" required="required"/>	
+</p>
+<p>
+<label for="email">Email</label>
+<input type="email" name="email" id="email" required="required" placeholder="enter your email"/>
+</p>
+                <p>
+                    <label for="phonenumber">Phone number</label>
+                    <input type="text" name="phonenumber" id="phonenumber" required="required" pattern="[\d ]{8,12}"/>
+                </p>
+
+</fieldset>
+
+<fieldset>
+<legend>Please select your skills</legend>
+<p><label for="programming">programming</label> 
+				<input type="checkbox" id="programming" name="category[]" value="prog" checked="checked"/>
+			
+				<label for="net">networking</label> 
+				<input type="checkbox" id="net" name="category[]" value="net"/>
+				
+				<label for="web">web developing</label> 
+				<input type="checkbox" id="web" name="category[]" value="web"/>
+			
+				<label for="software">software developer</label> 
+				<input type="checkbox" id="software" name="category[]" value="software"/>
+			
+				<label for="db">database</label> 
+				<input type="checkbox" id="db" name="category[]" value="db"/>
+				
+				<label for="sa">system analyst</label> 
+				<input type="checkbox" id="sa" name="category[]" value="sa"/>
+				
+				<label for="pm">project management</label> 
+				<input type="checkbox" id="pm" name="category[]" value="pm"/>
+				
+				<label for="other_qualification">other skills</label> 
+				<input type="checkbox" id="other_qualification" name="category[]" value="Comment"/></p>
+
+				
+               <p>
+                    <textarea name="otherskills" id="otherskills" placeholder="Write any other skills you have here..." rows="4" cols="40"></textarea><span id="comCheck"></span>
+                </p>				
+				</fieldset>
+				
+				<p>				
+				<input type= "submit" value="submit"/> 
+				<input type="reset"  value="Reset" />
+				</p>
+</form>
+
+
+<footer>
+<h4>Essam Osaysa</h4>
+<h4><a href="mailto:101821817@student.swin.edu.au">101821817@student.swin.edu.au</a></h4>
+<h4>Phone.No-0412823055</h4>
+</footer>
+</body>
+</html>
